@@ -1726,11 +1726,11 @@
         },
         {
             "name": "wenmark/wp-rocket",
-            "version": "3.23.3.2",
+            "version": "3.24.3",
             "dist": {
                 "type": "zip",
-                "url": "https://packages.wenmarkdigital.com/satispress/wp-rocket/3.23.3.2",
-                "shasum": "d581bbb2ccf4bd3dbc987d7642756759da3b6a85"
+                "url": "https://packages.wenmarkdigital.com/satispress/wp-rocket/3.24.3",
+                "shasum": "3e2e69a66b9aafe832e2fd7e3a43b8a13e30fd52"
             },
             "require": {
                 "composer/installers": "^1.0 || ^2.0"
