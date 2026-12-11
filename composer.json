@@ -85,7 +85,7 @@
     "wenmark/gp-ecommerce-fields": "^1.2",
     "wenmark/wp-mail-smtp-pro": "^4",
     "wp-plugin/google-sitemap-generator": "^4.1",
-    "smcothrift/donation-manager": "5.13.3",
+    "smcothrift/donation-manager": "5.14.0",
     "wp-plugin/api-for-htmx": "1.0.0",
     "wp-plugin/wordpress-seo": "^26",
     "wenmark/wordpress-seo-premium": "^26",
