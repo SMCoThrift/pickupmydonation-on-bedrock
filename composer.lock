@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "5be2c7043836d6dc1b177287a1564fe0",
+    "content-hash": "360302a41081cba58cb1d34b5f15261a",
     "packages": [
         {
             "name": "a5hleyrich/wp-background-processing",
@@ -1153,16 +1153,16 @@
         },
         {
             "name": "smcothrift/donation-manager",
-            "version": "5.14.1",
+            "version": "5.15.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/SMCoThrift/donation-manager.git",
-                "reference": "92a6f7869aec953ebe10b065f532a0d0767fa653"
+                "reference": "96858957d8cce3b73c51ea8386826fa1f62bd875"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/SMCoThrift/donation-manager/zipball/92a6f7869aec953ebe10b065f532a0d0767fa653",
-                "reference": "92a6f7869aec953ebe10b065f532a0d0767fa653",
+                "url": "https://api.github.com/repos/SMCoThrift/donation-manager/zipball/96858957d8cce3b73c51ea8386826fa1f62bd875",
+                "reference": "96858957d8cce3b73c51ea8386826fa1f62bd875",
                 "shasum": ""
             },
             "require": {
@@ -1198,10 +1198,10 @@
             "description": "WordPress plugin for handling donations",
             "homepage": "https://github.com/SMCoThrift/donation-manager",
             "support": {
-                "source": "https://github.com/SMCoThrift/donation-manager/tree/5.14.1",
+                "source": "https://github.com/SMCoThrift/donation-manager/tree/5.15.0",
                 "issues": "https://github.com/SMCoThrift/donation-manager/issues"
             },
-            "time": "2026-12-11T15:33:34+00:00"
+            "time": "2026-12-14T19:53:00+00:00"
         },
         {
             "name": "symfony/polyfill-ctype",
