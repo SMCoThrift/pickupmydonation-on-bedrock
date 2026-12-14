@@ -46,6 +46,10 @@ Since Donation Manager 5.12.0 (2026-11-03), orphaned donors who declined fee-bas
 - **Stats:** the "Orphaned Donation Stats" Dashboard widget. Upgrades also count in the partner rows of the main stats, on the day the donation was submitted.
 - The commented-out `followup-emails/` script in the crontab (a 2023 version that emailed every orphan, off since March 2025) was replaced by this job. The previous crontab is saved at `/sites/pickupmydonation.com/crontab-backup-20261103.txt`.
 
+## Item-only partners (Good Steward)
+
+Since Donation Manager 5.15.0 (2026-12-14), an Organization with **Item-Only Partner** on (Organization Options) picks up only its own Donation Options in a list of orphan zips, without becoming the partner for them. Good Steward (org 1079469, trans dept 1079470, goodstewardm@gmail.com) takes "Bags/Boxes of Clothing & Linens" (term 8) in 272 NC/SC orphan zips, for Jake (PMD message 10592196109). The 23 Columbia, SC zips Jake listed were left out because Palmetto Thrift Store serves them. Clothing-only donations there go to Good Steward alone; clothing plus other items go to the orphaned donation contacts, and Good Steward gets a copy. The "Item Partner Requests" Dashboard widget counts them. How it works, and why the zips are a list rather than Pickup Codes, is in the plugin's `AGENTS.md`.
+
 ## Priority zip reassignment
 
 Priority zips are `pickup_code` terms on `trans_dept` posts. An organization's `pickup_settings.priority_pickup` makes it a priority partner, and `pickup_settings_donation_routing` sets delivery (`email` or `1800gj_api`). Key IDs:
